@@ -18097,12 +18097,17 @@
           "area": [7378, 4924],
           "crop": [8, 6, 7360, 4912],
           "files": 8
+        },
+        {
+          "area": [7378, 4980],
+          "crop": [14, 56, 7360, 4912],
+          "files": 1
         }
       ],
       "verification": {
         "corpus_files": 2,
         "observed_data_max": 16383,
-        "notes": ["image crops: the camera's own output size, measured from 8 files (the embedded full-size JPEG: 8)", "crop confirmed from sample files"]
+        "notes": ["image crops: the camera's own output size, measured from 9 files (the embedded full-size JPEG: 9)", "crop confirmed from sample files"]
       }
     },
     {
